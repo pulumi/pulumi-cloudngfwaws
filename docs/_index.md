@@ -12,7 +12,7 @@ The Palo Alto Networks Cloud NGFW for AWS provider is available as a package in 
 * JavaScript/TypeScript: [`@pulumi/cloudngfwaws`](https://www.npmjs.com/package/@pulumi/cloudngfwaws)
 * Python: [`pulumi-cloudngfwaws`](https://pypi.org/project/pulumi-cloudngfwaws/)
 * Go: [`github.com/pulumi/pulumi-cloudngfwaws/sdk/v2/go/cloudngfwaws`](https://github.com/pulumi/pulumi-cloudngfwaws)
-* .NET: [`Pulumi.Cloudngfwaws`](https://www.nuget.org/packages/Pulumi.Cloudngfwaws)
+* .NET: [`Pulumi.CloudNgfwAws`](https://www.nuget.org/packages/Pulumi.CloudNgfwAws)
 * Java: [`com.pulumi/cloudngfwaws`](https://central.sonatype.com/artifact/com.pulumi/cloudngfwaws)
 
 ## Overview
@@ -37,6 +37,10 @@ The initial portion of the authentication workflow uses the AWS Go SDK, and as s
 
 
 
+```bash
+pulumi config set cloudngfwaws:jsonConfigFile '~/.cloudngfwaws_creds.json'
+```
+
 Example JSON config file:
 
 ```shell
@@ -54,6 +58,7 @@ There are multiple ways to specify the provider's parameters.  If overlapping va
 2. Environment variable (where applicable)
 3. Taken from the JSON config file
 ## Configuration Reference
+### Optional
 
 - `accessKey` (String) (Used for the initial `sts assume role`) AWS access key. Environment variable: `CLOUDNGFWAWS_ACCESS_KEY`. JSON conf file variable: `access-key`.
 - `accountAdminArn` (String) The ARN allowing account admin permissions. Environment variable: `CLOUDNGFWAWS_ACCT_ADMIN_ARN`. JSON conf file variable: `account-admin-arn`.
