@@ -1749,15 +1749,15 @@ class SecurityRuleSourceArgs:
 
 
 class GetAccountsAccountDetailArgsDict(TypedDict):
-    account_id: _builtins.str
+    account_id: pulumi.Input[_builtins.str]
     """
     The account id.
     """
-    external_id: _builtins.str
+    external_id: pulumi.Input[_builtins.str]
     """
     External Id of the onboarded account
     """
-    onboarding_status: _builtins.str
+    onboarding_status: pulumi.Input[_builtins.str]
     """
     Onboarding status of the account.
     """
@@ -1765,13 +1765,13 @@ class GetAccountsAccountDetailArgsDict(TypedDict):
 @pulumi.input_type
 class GetAccountsAccountDetailArgs:
     def __init__(__self__, *,
-                 account_id: _builtins.str,
-                 external_id: _builtins.str,
-                 onboarding_status: _builtins.str):
+                 account_id: pulumi.Input[_builtins.str],
+                 external_id: pulumi.Input[_builtins.str],
+                 onboarding_status: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str account_id: The account id.
-        :param _builtins.str external_id: External Id of the onboarded account
-        :param _builtins.str onboarding_status: Onboarding status of the account.
+        :param pulumi.Input[_builtins.str] account_id: The account id.
+        :param pulumi.Input[_builtins.str] external_id: External Id of the onboarded account
+        :param pulumi.Input[_builtins.str] onboarding_status: Onboarding status of the account.
         """
         pulumi.set(__self__, "account_id", account_id)
         pulumi.set(__self__, "external_id", external_id)
@@ -1779,38 +1779,38 @@ class GetAccountsAccountDetailArgs:
 
     @_builtins.property
     @pulumi.getter(name="accountId")
-    def account_id(self) -> _builtins.str:
+    def account_id(self) -> pulumi.Input[_builtins.str]:
         """
         The account id.
         """
         return pulumi.get(self, "account_id")
 
     @account_id.setter
-    def account_id(self, value: _builtins.str):
+    def account_id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "account_id", value)
 
     @_builtins.property
     @pulumi.getter(name="externalId")
-    def external_id(self) -> _builtins.str:
+    def external_id(self) -> pulumi.Input[_builtins.str]:
         """
         External Id of the onboarded account
         """
         return pulumi.get(self, "external_id")
 
     @external_id.setter
-    def external_id(self, value: _builtins.str):
+    def external_id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "external_id", value)
 
     @_builtins.property
     @pulumi.getter(name="onboardingStatus")
-    def onboarding_status(self) -> _builtins.str:
+    def onboarding_status(self) -> pulumi.Input[_builtins.str]:
         """
         Onboarding status of the account.
         """
         return pulumi.get(self, "onboarding_status")
 
     @onboarding_status.setter
-    def onboarding_status(self, value: _builtins.str):
+    def onboarding_status(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "onboarding_status", value)
 
 
